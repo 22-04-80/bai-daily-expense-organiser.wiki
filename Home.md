@@ -3,7 +3,7 @@
 
 Zasadniczym celem przedmiotu jest zrealizowanie projektu informatycznego polegającego na opracowaniu i wykonaniu aplikacji. Poniżej zawarte zostały szczegółowe wymagania dotyczące realizacji projektu. Projekt może być oceniony pozytywnie tylko, gdy spełnione zostaną wszystkie wymienione wymagania.
 
-## A.PROJEKT
+# A.PROJEKT
 ## B.Wybór tematu
 Celem projektu jest opracowanie i wykonanie aplikacji w architekturze klient-serwer.
 Temat aplikacji jest dowolny, wybrany przez zespół projektowy. Tematy nie mogą się powtarzać.
@@ -49,7 +49,7 @@ Audacity (https://www.audacityteam.org/)
 Proponowane narzędzia są całkowicie bezpłatne, jednakże bardzo popularne oraz wykorzystywane również w zastosowaniach profesjonalnych. Jeśli używasz innych narzędzi, możesz je także wykorzystać. Sposób użycia podanych narzędzi znajdziesz w pokaźniej liczbie filmów instruktażowych dostępnych na platformie youtube, np:
 https://www.youtube.com/results?search_query=obs+studio
 Dobrym pomysłem jest podzielenie wideo prezentacji na mniejsze części, nagranie ich osobno, a następnie połączenie w całość w programie do edycji obrazu i dźwięku.
-## B.Przekazanie prezentacji do oceny
+# B.Przekazanie prezentacji do oceny
 Umieść plik MP4 wideo prezentacji na platformie uczelnianej Microsoft 365 w folderze Projekt, wraz z pozostałymi plikami projektu.
 ## C.OCENA PROJEKTU I WIEDZY STUDENTÓW
 Ocena projektu
