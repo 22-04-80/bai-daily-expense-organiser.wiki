@@ -90,20 +90,22 @@ categorySelect
 
 
 Typy danych:
-`Table "product" {`
-  `"id" INTEGER [pk]`
-  `"price" INTEGER`
-  `"name" VARCHAR`
-  `"categories" [category]`
-`}`
-`Table "category" {`
-  `"id" INTEGER [pk]`
-  `"name" VARCHAR`
-`}`
-`Table "grocery_list" {`
-  `"id" INTEGER [pk]`
-  `"name" VARCHAR`
-  `"date": datetime`
-  `"products": [product]`
-`}`
+``` sql
+Table "product" {
+  "id" INTEGER [pk]
+  "price" INTEGER
+  "name" VARCHAR
+  "categories" [category]``
+}
+Table "category" {
+  "id" INTEGER [pk]
+  "name" VARCHAR
+}
+Table "grocery_list" {
+  "id" INTEGER [pk]
+  "name" VARCHAR
+  "date": datetime
+  "products": [product]
+}
+```
 
