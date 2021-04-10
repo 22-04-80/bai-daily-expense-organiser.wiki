@@ -1,5 +1,7 @@
-Adres: `https://my.api.mockaroo.com`
+Adres: `https://my.api.mockaroo.com`<br>
 Wymagany header: "X-API-Key: <api_key>"
+
+Żaden `GET` nie wymaga przesłania żadnych dodatkowych danych (nie licząc klucza do API). Metody `POST` powinny zawierać określone ciało zapytania **ale nie jest to w żaden sposób walidowane** czyli jak wykonamy zapytanie bez określonego ciała to zapytanie i tak się powiedzie.
 
 * `GET /"categories"`
 <br>Zwraca:
