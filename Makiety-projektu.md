@@ -1,0 +1,1 @@
+Makiety projektu dostępne są pod linkiem https://balsamiq.cloud/s9mdo39/p2ha9d1.
